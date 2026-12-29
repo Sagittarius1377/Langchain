@@ -1,8 +1,9 @@
+
 from agent import get_agent
 import streamlit as st
 
-st.subheader("Google Search Agent")
-st.caption("Search Anything on google and get real time weather details as well")
+st.subheader("Email Agent")
+st.caption("Send email to any email address")
 
 if "messages" not in st.session_state:
     st.session_state.messages = []
@@ -26,3 +27,5 @@ if query:
     
     st.session_state.messages.append({"role":"ai", "content":ans})
     st.chat_message("ai").markdown(ans)
+    
+    

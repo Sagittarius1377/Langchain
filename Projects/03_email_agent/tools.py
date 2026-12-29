@@ -8,7 +8,7 @@ from langchain.tools import tool
 # 1. Define configuration variables
 smtp_server = "smtp.gmail.com"
 smtp_port = 587              
-sender_email = "prateek29mishra@gmail.com"
+sender_email = "bingo98730@gmail.com"
 password = "czjl ttvi nnyg vftx"  
 
 def send_email_by_gmail(to:str, subject:str, body_text:str):
